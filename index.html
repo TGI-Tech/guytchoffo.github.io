@@ -3,371 +3,82 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guy Roger Tchoffo | Portfolio</title>
+  <title>Guy Roger Tchoffo | DevOps Engineer and Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Guy Roger Tchoffo, DevOps engineer and full-stack developer in Ontario, Canada." />
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background-color: #f4f8fb;
-      color: #333;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-
-    /* HEADER - Black with compact design */
-    header {
-      background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
-      color: white;
-      text-align: center;
-      padding: 15px 20px;
-      border-bottom: 3px solid #6a0dad;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
-      width: 100%;
-    }
-
-    header h1 {
-      font-size: 1.8rem;
-      margin-bottom: 5px;
-    }
-
-    header .address {
-      font-size: 0.85rem;
-      color: #bbb;
-      font-style: italic;
-      margin: 5px 0;
-    }
-
-    header h3 {
-      font-size: 1rem;
-      font-weight: normal;
-      color: #ddd;
-    }
-
-    /* MAIN CONTENT */
-    .page-wrapper {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 30px 20px;
-      max-width: 1400px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    main {
-      background: white;
-      padding: 40px;
-      border-radius: 20px;
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-      border: 3px solid #00b4ff;
-      width: 100%;
-      max-width: 1200px;
-    }
-
-    section {
-      margin-bottom: 40px;
-    }
-
-    section:last-child {
-      margin-bottom: 0;
-    }
-
-    h2 {
-      color: #005bbb;
-      border-left: 6px solid #6a0dad;
-      padding-left: 12px;
-      margin-bottom: 25px;
-      font-size: 1.5rem;
-    }
-
-    .intro {
-      font-size: 1.1rem;
-      line-height: 1.6;
-      color: #555;
-    }
-
-    /* PROJECTS GRID */
-    .projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      justify-content: center;
-    }
-
-    .project-link {
-      text-decoration: none;
-      color: white;
-      padding: 20px;
-      font-weight: bold;
-      font-size: 1rem;
-      text-align: center;
-      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
-      transition: all 0.3s ease;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .project-link::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: -100%;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(120deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0));
-      transition: left 0.5s ease;
-    }
-
-    .project-link:hover::after {
-      left: 100%;
-    }
-
-    .project-link:hover {
-      transform: scale(1.05);
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-    }
-
-    /* Button Shapes */
-    .circle {
-      border-radius: 50px;
-    }
-
-    .rectangle {
-      border-radius: 12px;
-    }
-
-    /* Colors */
-    .c1 { background: linear-gradient(45deg, #00b4ff, #0095ff); }
-    .c2 { background: linear-gradient(45deg, #ff7b00, #ff9500); }
-    .c3 { background: linear-gradient(45deg, #28a745, #00c851); }
-    .c4 { background: linear-gradient(45deg, #6f42c1, #b066ff); }
-    .c5 { background: linear-gradient(45deg, #e83e8c, #ff5fa2); }
-    .c6 { background: linear-gradient(45deg, #17a2b8, #20c997); }
-    .c7 { background: linear-gradient(45deg, #ffc107, #ffcd39); color: #333; }
-
-    /* CONTACT SECTION */
-    .contact-links {
-      display: flex;
-      gap: 15px;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .contact-links a {
-      text-decoration: none;
-      color: white;
-      background: linear-gradient(135deg, #6a0dad, #9370db);
-      padding: 12px 20px;
-      border-radius: 8px;
-      font-weight: bold;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    }
-
-    .contact-links a:hover {
-      background: linear-gradient(135deg, #000000, #1a1a1a);
-      transform: translateY(-3px);
-      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
-    }
-
-    /* BLACK 3D BAND */
-    .black-band {
-      background: linear-gradient(135deg, #000000 0%, #2a2a2a 50%, #000000 100%);
-      padding: 25px 20px;
-      width: 100%;
-      box-shadow: 
-        inset 0 4px 8px rgba(0, 0, 0, 0.5),
-        0 4px 15px rgba(0, 0, 0, 0.4);
-      border-top: 2px solid #444;
-      border-bottom: 2px solid #444;
-      transform: perspective(1000px) rotateX(2deg);
-      margin-top: 30px;
-    }
-
-    .horizontal-projects {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 15px 12px;
-      max-width: 1400px;
-      margin: 0 auto;
-      justify-items: center;
-    }
-
-    .horizontal-project {
-      text-decoration: none;
-      padding: 10px 15px;
-      font-weight: bold;
-      text-align: center;
-      border-radius: 8px;
-      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
-      transition: all 0.3s ease;
-      transform: perspective(800px) rotateY(0deg);
-      font-size: 0.8rem;
-      white-space: nowrap;
-      width: 100%;
-      max-width: 180px;
-    }
-
-    .horizontal-project:hover {
-      transform: perspective(800px) rotateY(10deg) translateY(-4px);
-      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7);
-    }
-
-    /* 3-Color System: Black, White, Violet */
-    .sb-black {
-      background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
-      color: white;
-    }
-
-    .sb-white {
-      background: linear-gradient(135deg, #ffffff 0%, #f0f0f0 100%);
-      color: #333;
-      border: 2px solid #ccc;
-    }
-
-    .sb-violet {
-      background: linear-gradient(135deg, #6a0dad 0%, #9370db 100%);
-      color: white;
-    }
-
-    /* FOOTER - Black with compact design */
-    footer {
-      background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
-      color: white;
-      text-align: center;
-      padding: 15px 20px;
-      border-top: 3px solid #6a0dad;
-      box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.6);
-      width: 100%;
-      font-size: 0.9rem;
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 768px) {
-      header h1 {
-        font-size: 1.4rem;
-      }
-
-      header h3 {
-        font-size: 0.9rem;
-      }
-
-      main {
-        padding: 25px;
-      }
-
-      .projects {
-        grid-template-columns: 1fr;
-      }
-
-      .horizontal-project {
-        font-size: 0.75rem;
-        padding: 8px 14px;
-      }
-    }
+    :root { --ink: #1d1a24; --muted: #5d5868; --line: #dedae6; --accent: #6a0dad; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header { background: #121015; color: #fff; padding: 64px 0 56px; border-bottom: 4px solid var(--accent); }
+    h1 { font-size: 2.5rem; line-height: 1.15; }
+    header p { color: #d3cedc; margin-top: 10px; max-width: 60ch; }
+    header .role { color: #fff; font-size: 1.2rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    nav a { color: #fff; text-decoration: none; border: 1px solid #8d8798; border-radius: 6px; padding: 9px 18px; }
+    nav a.main { background: var(--accent); border-color: var(--accent); }
+    nav a:hover { border-color: #fff; }
+    section { padding: 48px 0 0; }
+    h2 { font-size: 1.5rem; margin-bottom: 8px; }
+    article { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 1.15rem; }
+    article p { color: var(--muted); max-width: 70ch; margin: 4px 0; }
+    article .tech { color: var(--ink); font-size: .92rem; }
+    main a { color: var(--accent); }
+    a:focus-visible { outline: 3px solid #b066ff; outline-offset: 3px; }
+    dl { display: grid; grid-template-columns: 220px 1fr; gap: 12px 24px; margin-top: 14px; }
+    dt { font-weight: 600; }
+    dd { color: var(--muted); }
+    footer { margin-top: 56px; padding: 24px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    @media (max-width: 600px) { h1 { font-size: 1.9rem; } header { padding: 44px 0 40px; } dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 12px; } }
   </style>
 </head>
 <body>
-  <!-- HEADER -->
   <header>
-    <h1>Guy Roger Tchoffo</h1>
-    <p class="address">Wasaga Beach, Ontario, Canada</p>
-    <h3>DevOps Engineer | Full-Stack Developer | ASP.NET MVC | Frontend with React</h3>
-  </header>
-
-  <!-- MAIN CONTENT -->
-  <div class="page-wrapper">
-    <main>
-      <!-- INTRO -->
-      <section>
-        <p class="intro">Welcome to my portfolio. I specialize in CI/CD automation, Kubernetes, cloud infrastructure, and full-stack development.</p>
-      </section>
-
-      <!-- PROJECTS -->
-      <section>
-        <h2>My Projects</h2>
-        <div class="projects">
-          <!-- Circle Buttons -->
-          <a href="https://github.com/TGI-Tech/docker-setup" class="project-link circle c1" target="_blank">🐳 Docker Setup</a>
-          <a href="https://github.com/guytchoffo/Dockerfile" class="project-link circle c2" target="_blank">🧱 Dockerfile Config</a>
-          <a href="https://github.com/guytchoffo/expresso-project" class="project-link circle c3" target="_blank">☕ Expresso Project</a>
-          <a href="https://github.com/guytchoffo/Frontendprettyprincess" class="project-link circle c4" target="_blank">💅 Frontend Pretty Princess</a>
-          <a href="https://github.com/guytchoffo/posgreSql" class="project-link circle c5" target="_blank">🗄️ PostgreSQL Integration</a>
-          <a href="https://github.com/guytchoffo/Project-Pretty" class="project-link circle c6" target="_blank">✨ Project Pretty</a>
-          <a href="https://github.com/guytchoffo/revive-project" class="project-link circle c7" target="_blank">🔁 Revive Project</a>
-
-          <!-- Rectangle Buttons -->
-          <a href="https://github.com/guytchoffo/sonarqube-projet" class="project-link rectangle c1" target="_blank">🔍 SonarQube Analysis</a>
-          <a href="https://github.com/guytchoffo/tcf" class="project-link rectangle c2" target="_blank">⚙️ TCF System</a>
-          <a href="https://github.com/guytchoffo/terraform" class="project-link rectangle c3" target="_blank">🌍 Terraform Infrastructure</a>
-          <a href="https://github.com/guytchoffo/terraform-project" class="project-link rectangle c4" target="_blank">🏗️ Terraform Project</a>
-          <a href="https://github.com/guytchoffo/PrettyPrincess" class="project-link rectangle c5" target="_blank">👑 Pretty Princess</a>
-          <a href="https://github.com/guytchoffo/PrettyPrincessMVC" class="project-link rectangle c6" target="_blank">👑 Pretty Princess MVC</a>
-        </div>
-      </section>
-
-      <!-- CONTACT -->
-      <section>
-        <h2>Contact</h2>
-        <div class="contact-links">
-          <a href="mailto:taguytgi@gmail.com">📧 Email Me</a>
-          <a href="https://www.linkedin.com/in/guyrogertchoffo/" target="_blank">💼 LinkedIn</a>
-          <a href="https://github.com/guytchoffo" target="_blank">💻 GitHub</a>
-        </div>
-      </section>
-    </main>
-  </div>
-
-  <!-- BLACK 3D BAND WITH ADDITIONAL PROJECTS -->
-  <div class="black-band">
-    <div class="horizontal-projects">
-      <a href="https://github.com/guytchoffo/Apptest-boucle" class="horizontal-project sb-violet" target="_blank">🔄 Loop Test App</a>
-      <a href="https://github.com/guytchoffo/asp.net" class="horizontal-project sb-black" target="_blank">🌐 ASP.NET</a>
-      <a href="https://github.com/guytchoffo/CSharp" class="horizontal-project sb-white" target="_blank">💻 C# Projects</a>
-      <a href="https://github.com/guytchoffo/capitalEtPlacement" class="horizontal-project sb-violet" target="_blank">💰 Capital & Investment</a>
-      <a href="https://github.com/guytchoffo/Class-and-Method" class="horizontal-project sb-black" target="_blank">📚 Class & Method</a>
-      <a href="https://github.com/guytchoffo/classeEtPattern" class="horizontal-project sb-white" target="_blank">🎨 Class & Pattern</a>
-      <a href="https://github.com/guytchoffo/classepoo" class="horizontal-project sb-violet" target="_blank">🧩 OOP Class</a>
-      <a href="https://github.com/guytchoffo/ConsoleApp1" class="horizontal-project sb-black" target="_blank">⚙️ Console App 1</a>
-      
-      <a href="https://github.com/guytchoffo/ConsoleApp2" class="horizontal-project sb-white" target="_blank">⚙️ Console App 2</a>
-      <a href="https://github.com/guytchoffo/createPodKubenetes" class="horizontal-project sb-violet" target="_blank">☸️ Create Pod K8s</a>
-      <a href="https://github.com/TGI-Tech/docker-setup" class="horizontal-project sb-black" target="_blank">🐋 Docker Compose</a>
-      <a href="https://github.com/guytchoffo/les-variables" class="horizontal-project sb-white" target="_blank">📊 Variables</a>
-      <a href="https://github.com/guytchoffo/MAUI" class="horizontal-project sb-violet" target="_blank">📱 MAUI</a>
-      <a href="https://github.com/guytchoffo/NomDuProjet" class="horizontal-project sb-black" target="_blank">📂 Project Name</a>
-      <a href="https://github.com/guytchoffo/organiserCode" class="horizontal-project sb-white" target="_blank">🗂️ Organize Code</a>
-      <a href="https://github.com/guytchoffo/politique" class="horizontal-project sb-violet" target="_blank">📜 Policy</a>
-      
-      <a href="https://github.com/guytchoffo/primeNumbers" class="horizontal-project sb-black" target="_blank">🔢 Prime Numbers</a>
-      <a href="https://github.com/guytchoffo/projet" class="horizontal-project sb-white" target="_blank">🚀 Project</a>
-      <a href="https://github.com/guytchoffo/projet-jeux" class="horizontal-project sb-violet" target="_blank">🎮 Game Project</a>
-      <a href="https://github.com/guytchoffo/projet-ks82" class="horizontal-project sb-black" target="_blank">🔧 Project KS82</a>
-      <a href="https://github.com/guytchoffo/projet-kubernetes" class="horizontal-project sb-white" target="_blank">☸️ Kubernetes Project</a>
-      <a href="https://github.com/guytchoffo/projet-react" class="horizontal-project sb-violet" target="_blank">⚛️ React Project</a>
-      <a href="https://github.com/guytchoffo/somme-de-suiteCSharp" class="horizontal-project sb-black" target="_blank">➕ Sequence Sum C#</a>
-      <a href="https://github.com/guytchoffo/suiteDeNombre1-100" class="horizontal-project sb-white" target="_blank">🔢 Number Sequence 1-100</a>
-      
-      <a href="https://github.com/guytchoffo/table-des-carreCSharp" class="horizontal-project sb-violet" target="_blank">⬛ Square Table C#</a>
-      <a href="https://github.com/guytchoffo/tableDesCarres" class="horizontal-project sb-black" target="_blank">⬛ Squares Table</a>
-      <a href="https://github.com/guytchoffo/terraform2" class="horizontal-project sb-white" target="_blank">🌍 Terraform 2</a>
-      <a href="https://github.com/guytchoffo/training-csharp2boucle" class="horizontal-project sb-violet" target="_blank">🏋️ C# Loop Training</a>
-      <a href="https://github.com/guytchoffo/TrainningCSharp" class="horizontal-project sb-black" target="_blank">🏋️ C# Training</a>
-      <a href="https://github.com/guytchoffo/UnitTestProject1" class="horizontal-project sb-white" target="_blank">🧪 Unit Test Project</a>
-      <a href="https://github.com/guytchoffo/WPF-WITH-CSharp" class="horizontal-project sb-violet" target="_blank">🖥️ WPF with C#</a>
+    <div class="wrap">
+      <h1>Guy Roger Tchoffo</h1>
+      <p class="role">DevOps Engineer and Full-Stack Developer</p>
+      <p>I specialize in CI/CD automation, Kubernetes, cloud infrastructure and full-stack development. Based in Wasaga Beach, Ontario, Canada.</p>
+      <nav aria-label="Contact and profiles">
+        <a class="main" href="mailto:taguytgi@gmail.com">Email me</a>
+        <a href="https://www.linkedin.com/in/guyrogertchoffo/">LinkedIn</a>
+        <a href="https://github.com/TGI-Tech">GitHub</a>
+      </nav>
     </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer>
-    <p>© 2025 Guy Roger Tchoffo | DevOps Engineer | Full-Stack Developer</p>
-  </footer>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Projects</h2>
+      <article>
+        <h3><a href="https://github.com/TGI-Tech/docker-setup">.NET API in Docker</a></h3>
+        <p>A .NET 8 API packaged with a multi-stage Dockerfile and started with Docker Compose.</p>
+        <p class="tech">.NET 8, C#, Docker, Docker Compose</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/TGI-Tech/PrettyPrincessDevopsDeployment">Pretty Princess online shop</a></h3>
+        <p>The front end of an online shop, with a catalog, search, cart, payment pages and dashboards.</p>
+        <p class="tech">React, React Router, Bootstrap, Axios</p>
+      </article>
+      <article>
+        <h3><a href="https://github.com/TGI-Tech/shopping-cart">Code quality pipeline</a></h3>
+        <p>A Jenkins pipeline that builds its own scanner image and sends code analysis to SonarQube.</p>
+        <p class="tech">Jenkins, SonarQube, Docker</p>
+      </article>
+      <article>
+        <h3>Microservices on AWS EKS</h3>
+        <p>A training project that prepares an open-source .NET shop for Kubernetes, with Terraform and Helm. The source is private.</p>
+        <p class="tech">AWS, Terraform, Kubernetes, Helm</p>
+      </article>
+    </section>
+    <section>
+      <h2>Skills</h2>
+      <dl>
+        <dt>DevOps</dt><dd>Docker, Kubernetes, Helm, Jenkins, SonarQube</dd>
+        <dt>Cloud and infrastructure</dt><dd>AWS, Terraform</dd>
+        <dt>Development</dt><dd>C#, .NET, ASP.NET MVC, JavaScript, React</dd>
+      </dl>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Guy Roger Tchoffo</div></footer>
 </body>
 </html>
